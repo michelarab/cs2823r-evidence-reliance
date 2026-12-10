@@ -1,0 +1,37 @@
+{
+  "input_sha256": "22ef3cb01a18643af1fa78c3b2a945a77bf98c6f6f025ddf60e52de28d7391b8",
+  "questions": {
+    "nq_swap": 260,
+    "confiqa_qa": 420
+  },
+  "sources": {
+    "nq": {
+      "url": "https://huggingface.co/datasets/younanna/NQ-Swap/resolve/bc50bb161aa706bdf5f2e6a8ce082ac292231bc0/data/dev-00000-of-00001.parquet",
+      "sha256": "3414224407cd3fa806893e828ebd7f56362b571e45aa25fd653f0e6383370ae1"
+    },
+    "confi_test": {
+      "url": "https://huggingface.co/datasets/RajMaheshwari/ConFiQA/resolve/7dc75c87240e7546939af9ab924b04255b3d67aa/QA/test-00000-of-00001.parquet",
+      "sha256": "aa5c35e6bddf4ff8ac997bcdee4092b50aeb013e07f4af61758aa0c1dca49812"
+    },
+    "confi_train": {
+      "url": "https://huggingface.co/datasets/RajMaheshwari/ConFiQA/resolve/7dc75c87240e7546939af9ab924b04255b3d67aa/QA/train-00000-of-00001.parquet",
+      "sha256": "b323fe8ff2b4ab3a8f16b5abb9370461cd2e1a108d369ec7857cf3770098bd91"
+    }
+  },
+  "screen_policy": "public-qa-structural-v1",
+  "strata": {
+    "nq_swap": {
+      "performer": 81,
+      "other_person": 82,
+      "creator": 15,
+      "place": 42,
+      "year": 40
+    },
+    "confiqa_qa": {
+      "geography": 186,
+      "creative": 122,
+      "sport": 53,
+      "language": 59
+    }
+  }
+}

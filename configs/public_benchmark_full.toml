@@ -1,0 +1,22 @@
+run_kind = "real_model_public_benchmarks_full"
+input = "data/processed/public_benchmark_full.jsonl"
+batch_size = 2
+max_input_tokens = 2048
+max_new_tokens = 32
+seed = 2823
+precision = "bf16"
+automated_screen_policy = "public-qa-structural-v1"
+
+[dataset_splits]
+nq_swap = "dev"
+confiqa_qa = "test"
+
+[revisions]
+base = "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b"
+sft = "f2a0b46b0cfda21003c6141b1ff837b7e165524d"
+dpo = "a7beb67e33ffd01cc87ac3b46cadc1000985b8db"
+rlvr = "666943798adbde0b1aff34626007e26986a3c107"
+
+[question_counts]
+nq_swap = 260
+confiqa_qa = 420
